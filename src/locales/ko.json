@@ -1,0 +1,195 @@
+{
+  "meta": {
+    "title": "Home Massage Da Nang - 다낭 전문 출장 마사지",
+    "description": "다낭 호텔·숙소로 찾아가는 전문 출장 마사지. 전통 마사지, 테라피, 부항, 괄사. 24시간 운영. 예약 핫라인 0935-922-854.",
+    "ogTitle": "Home Massage Da Nang - 다낭 전문 출장 마사지",
+    "ogDescription": "다낭 호텔·숙소로 찾아가는 전문 출장 마사지. 전통 마사지, 테라피, 부항, 괄사. 24시간 운영. 예약 핫라인 0935-922-854.",
+    "twitterTitle": "Home Massage Da Nang - 다낭 전문 출장 마사지",
+    "twitterDescription": "다낭 호텔·숙소로 찾아가는 전문 출장 마사지. 24시간 운영. 핫라인 0935-922-854.",
+    "ogImage": "https://homemassagedanang.com/og-image-en.jpg",
+    "ogUrl": "https://homemassagedanang.com/ko/"
+  },
+  "nav": {
+    "about": "소개",
+    "services": "서비스",
+    "benefits": "효과",
+    "pricing": "가격",
+    "faq": "FAQ",
+    "contact": "문의",
+    "callNow": "전화하기 0935-922-854",
+    "menuLabel": "메뉴"
+  },
+  "hero": {
+    "badge": "출장 마사지 · 다낭",
+    "titlePart1": "호텔·숙소로 찾아가는",
+    "titlePart2": "전문",
+    "titleHighlight": "출장 마사지",
+    "desc": "스파의 편안함을 숙소에서 그대로 누려보세요. 숙련된 전문 테라피스트가 여행의 피로와 스트레스를 풀어드립니다.",
+    "ctaBook": "예약하기",
+    "trustText": "다낭에서 2,000명 이상의 고객이 선택했습니다"
+  },
+  "about": {
+    "kicker": "회사 소개",
+    "titlePart1": "건강과 휴식을",
+    "titlePart2": "숙소에서 바로",
+    "desc": "Home Massage Da Nang은 이동할 필요 없이 고객에게 최고의 건강과 휴식을 전해드리기 위해 시작되었습니다. 다낭에서 가장 수준 높고, 안전하며, 편리한 출장 마사지 서비스를 제공하는 것을 자부합니다.",
+    "features": [
+      { "title": "편리함", "desc": "집이나 호텔에서 바로 마사지" },
+      { "title": "전문성", "desc": "체계적으로 교육받은 테라피스트" },
+      { "title": "합리적인 가격", "desc": "투명한 요금, 숨은 비용 없음" },
+      { "title": "24시간 운영", "desc": "필요할 때 언제든지" }
+    ],
+    "cardTrustPrefix": "다낭에서",
+    "cardTrustCount": "2,000명+",
+    "cardTrustSuffix": "고객이 신뢰합니다"
+  },
+  "services": {
+    "kicker": "코스",
+    "title": "서비스 안내",
+    "subtitle": "몸 상태에 가장 잘 맞는 코스를 선택하세요",
+    "minutes": "분",
+    "price": "가격",
+    "bookNow": "예약하기",
+    "popular": "인기",
+    "items": [
+      {
+        "duration": "60",
+        "title": "베이직 코스",
+        "desc": "어깨, 목, 등 등 뭉치기 쉬운 부위를 중심으로 한 부드러운 릴렉스 마사지입니다.",
+        "features": ["빠른 스트레스 해소", "근육 이완", "처음 받는 분께 추천"],
+        "price": "400,000₫",
+        "priceOld": "450,000₫"
+      },
+      {
+        "duration": "90",
+        "title": "스탠다드 코스",
+        "desc": "전신 마사지와 지압을 결합해 혈액순환을 돕고 에너지를 회복시켜 드립니다.",
+        "features": ["혈액순환 개선", "전신 통증 완화", "숙면에 도움"],
+        "price": "500,000₫",
+        "priceOld": "550,000₫"
+      },
+      {
+        "duration": "90",
+        "title": "프리미엄 코스",
+        "desc": "깊은 근육층까지 풀어주는 딥티슈 마사지로 만성 통증 부위를 집중 관리합니다.",
+        "features": ["만성 통증 케어", "근육 긴장 완화", "운동 후 회복"],
+        "price": "600,000₫",
+        "priceOld": "650,000₫",
+        "featured": true
+      },
+      {
+        "duration": "120",
+        "title": "VIP 코스",
+        "desc": "전신 마사지, 핫스톤, 기본 페이셜 케어를 결합한 종합 VIP 코스입니다.",
+        "features": ["최상의 휴식", "디톡스", "전신 종합 케어"],
+        "price": "750,000₫",
+        "priceOld": "800,000₫"
+      }
+    ]
+  },
+  "benefits": {
+    "kicker": "효과",
+    "title": "마사지의 놀라운 효과",
+    "subtitle": "마사지는 단순한 휴식이 아닌 전신 건강 관리입니다",
+    "items": [
+      { "icon": "moon", "title": "스트레스 해소", "desc": "길고 바쁜 하루가 남긴 피로와 긴장을 말끔히 풀어줍니다." },
+      { "icon": "activity", "title": "숙면", "desc": "매일 밤 더 쉽고 깊게 잠들 수 있도록 도와줍니다." },
+      { "icon": "heart", "title": "통증 완화", "desc": "근육통, 관절 뻣뻣함, 만성 허리 통증을 완화합니다." },
+      { "icon": "heart", "title": "혈액순환 개선", "desc": "혈류를 촉진해 온몸 구석구석 산소와 영양을 전달합니다." },
+      { "icon": "zap", "title": "에너지 회복", "desc": "체력을 되찾고 상쾌하고 가벼운 몸으로 일상에 복귀하세요." },
+      { "icon": "shield", "title": "면역력 강화", "desc": "림프 순환을 활성화해 몸을 건강하고 튼튼하게 지켜줍니다." }
+    ]
+  },
+  "process": {
+    "kicker": "이용 방법",
+    "title": "간단한 예약 절차",
+    "subtitle": "단 4단계로 휴식을 시작하세요",
+    "steps": [
+      { "title": "1. 예약", "desc": "핫라인으로 연락하거나 예약 양식을 작성하세요" },
+      { "title": "2. 확인", "desc": "저희가 다시 연락드려 예약을 확정합니다" },
+      { "title": "3. 테라피스트 방문", "desc": "약속한 시간에 고객님의 숙소로 방문합니다" },
+      { "title": "4. 휴식", "desc": "편안한 공간에서 전문 마사지를 즐기세요" }
+    ]
+  },
+  "pricing": {
+    "kicker": "가격",
+    "title": "서비스 요금",
+    "subtitle": "투명한 요금, 뛰어난 품질",
+    "headerPackage": "코스",
+    "headerDuration": "시간",
+    "headerPrice": "가격",
+    "footnote": "가격은 베트남 동(₫) 기준입니다. 400,000₫ ≈ 약 16 USD."
+  },
+  "testimonials": {
+    "kicker": "후기",
+    "title": "고객 후기",
+    "subtitle": "고객님의 만족이 저희의 성공입니다",
+    "verifiedLabel": "인증된 고객",
+    "items": [
+      {
+        "initial": "S",
+        "name": "Sarah Jenkins",
+        "quote": "서비스가 정말 훌륭했어요! 테라피스트가 정시에 도착해 필요한 도구를 모두 챙겨왔고, 아주 전문적으로 마사지해 주었어요. 그날 밤 정말 푹 잤습니다."
+      },
+      {
+        "initial": "M",
+        "name": "Minh Tuan",
+        "quote": "가격이 합리적이고 투명해요. 다낭 여행 중 스파를 찾아다닐 필요가 없어서 너무 편했어요. 꼭 다시 예약할 거예요."
+      },
+      {
+        "initial": "E",
+        "name": "Elena R.",
+        "quote": "지압 실력이 뛰어나서 어깨와 목 통증이 거의 사라졌어요. 교통 체증으로 5분 늦은 점은 아쉬웠지만 태도가 아주 좋았습니다."
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "title": "자주 묻는 질문",
+    "items": [
+      { "q": "얼마나 미리 예약해야 하나요?", "a": "가장 적합한 테라피스트를 배정할 수 있도록 최소 1~2시간 전에 예약하시길 권장합니다. 테라피스트 일정에 따라 급한 요청도 받고 있습니다." },
+      { "q": "테라피스트가 도구를 직접 가져오나요?", "a": "네. 깨끗한 수건, 마사지 오일 등 필요한 모든 도구를 챙겨서 방문합니다." },
+      { "q": "서비스 요금에 팁이 포함되어 있나요?", "a": "아니요, 안내된 가격에는 팁이 포함되어 있지 않습니다. 팁은 테라피스트에 대한 만족도에 따라 자유롭게 주시면 됩니다." },
+      { "q": "다낭의 어느 지역까지 서비스하나요?", "a": "다낭 시내 중심 지역과 모든 해변 지역에서 서비스합니다." }
+    ]
+  },
+  "contact": {
+    "kicker": "문의",
+    "title": "예약하기",
+    "subtitle": "오늘 고객님의 건강을 저희에게 맡겨주세요",
+    "hotline": "핫라인",
+    "address": "주소",
+    "addressValue": "베트남 다낭",
+    "hours": "운영 시간",
+    "hoursValue": "24시간 운영",
+    "form": {
+      "name": "이름",
+      "namePlaceholder": "홍길동",
+      "phone": "전화번호",
+      "phonePlaceholder": "+82 10 xxxx xxxx",
+      "email": "이메일",
+      "emailPlaceholder": "email{'@'}example.com",
+      "service": "서비스",
+      "servicePlaceholder": "서비스를 선택하세요",
+      "datetime": "희망 날짜 및 시간",
+      "message": "요청 사항",
+      "messagePlaceholder": "호텔 이름, 객실 번호 등 추가 요청 사항...",
+      "submit": "예약 요청 보내기",
+      "thanks": "예약 정보가 복사되었습니다. 이제 Zalo가 열립니다. 채팅창에 붙여넣기 후 보내주세요!"
+    }
+  },
+  "footer": {
+    "tagline": "다낭 전문 출장 마사지. 고객님의 공간에서 편안한 휴식과 수준 높은 건강 관리를 제공합니다.",
+    "quickLinks": "바로가기",
+    "linkHome": "홈",
+    "linkServices": "서비스",
+    "linkAbout": "소개",
+    "linkContact": "문의",
+    "contact": "연락처",
+    "addressValue": "베트남 다낭",
+    "hours": "운영 시간",
+    "hoursValue": "24시간 운영",
+    "copyright": "© 2026 Home Massage Da Nang. All rights reserved."
+  },
+  "floatingCta": "지금 전화하기"
+}

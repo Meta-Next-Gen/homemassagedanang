@@ -1,6 +1,7 @@
 <script setup>
 import { ref, computed } from 'vue'
 import { useI18n } from 'vue-i18n'
+import { LOCALES, getLocale } from '../i18n'
 
 const { t, tm, locale } = useI18n()
 
@@ -15,8 +16,7 @@ const testimonials = computed(() => tm('testimonials.items'))
 const faqs = computed(() => tm('faq.items'))
 const aboutFeatures = computed(() => tm('about.features'))
 
-const isEn = computed(() => locale.value === 'en')
-const otherLocaleHref = computed(() => (isEn.value ? '/' : '/en/'))
+const current = computed(() => getLocale(locale.value))
 
 const ZALO_URL = 'https://zalo.me/0935922854'
 
@@ -55,12 +55,19 @@ function handleSubmit(e) {
         </nav>
 
         <div class="hidden md:flex items-center gap-3">
-          <div class="inline-flex items-center rounded-full ring-1 ring-slate-200 bg-white p-0.5 text-xs font-semibold">
-            <a v-if="isEn" :href="otherLocaleHref" class="px-3 py-1.5 rounded-full text-ink-600 hover:text-brand-500 transition">VI</a>
-            <span v-else class="px-3 py-1.5 rounded-full bg-brand-500 text-white">VI</span>
-            <span v-if="isEn" class="px-3 py-1.5 rounded-full bg-brand-500 text-white">EN</span>
-            <a v-else :href="otherLocaleHref" class="px-3 py-1.5 rounded-full text-ink-600 hover:text-brand-500 transition">EN</a>
-          </div>
+          <details class="relative group/lang">
+            <summary class="list-none cursor-pointer inline-flex items-center gap-1.5 rounded-full ring-1 ring-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-ink-800 hover:text-brand-500 transition" :aria-label="current.label">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              {{ current.short }}
+              <svg class="w-3.5 h-3.5 transition group-open/lang:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <ul class="absolute right-0 mt-2 w-40 rounded-xl bg-white ring-1 ring-slate-200 shadow-lg py-1 text-sm">
+              <li v-for="l in LOCALES" :key="l.code">
+                <span v-if="l.code === current.code" class="block px-4 py-2 font-semibold text-brand-500">{{ l.label }}</span>
+                <a v-else :href="l.path" :hreflang="l.htmlLang" :lang="l.htmlLang" class="block px-4 py-2 text-ink-800 hover:bg-slate-50 hover:text-brand-500 transition">{{ l.label }}</a>
+              </li>
+            </ul>
+          </details>
 
           <a href="tel:0935922854" class="inline-flex items-center gap-2 rounded-full bg-brand-500 hover:bg-brand-600 text-white text-sm font-semibold px-5 py-2.5 transition shadow-sm">
             <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
@@ -82,11 +89,11 @@ function handleSubmit(e) {
           <a href="#faq" class="py-2" @click="closeMenu">{{ t('nav.faq') }}</a>
           <a href="#contact" class="py-2" @click="closeMenu">{{ t('nav.contact') }}</a>
 
-          <div class="mt-2 inline-flex items-center rounded-full ring-1 ring-slate-200 bg-white p-0.5 text-xs font-semibold self-start">
-            <a v-if="isEn" :href="otherLocaleHref" class="px-3 py-1.5 rounded-full text-ink-600">VI</a>
-            <span v-else class="px-3 py-1.5 rounded-full bg-brand-500 text-white">VI</span>
-            <span v-if="isEn" class="px-3 py-1.5 rounded-full bg-brand-500 text-white">EN</span>
-            <a v-else :href="otherLocaleHref" class="px-3 py-1.5 rounded-full text-ink-600">EN</a>
+          <div class="mt-2 flex flex-wrap gap-2 text-xs font-semibold">
+            <template v-for="l in LOCALES" :key="l.code">
+              <span v-if="l.code === current.code" class="px-3 py-1.5 rounded-full bg-brand-500 text-white">{{ l.label }}</span>
+              <a v-else :href="l.path" :hreflang="l.htmlLang" :lang="l.htmlLang" class="px-3 py-1.5 rounded-full ring-1 ring-slate-200 text-ink-600">{{ l.label }}</a>
+            </template>
           </div>
 
           <a href="tel:0935922854" class="mt-2 inline-flex justify-center rounded-full bg-brand-500 text-white font-semibold px-5 py-3">{{ t('nav.callNow') }}</a>
