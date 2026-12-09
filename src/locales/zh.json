@@ -1,0 +1,195 @@
+{
+  "meta": {
+    "title": "Home Massage Da Nang - 岘港专业上门按摩服务",
+    "description": "岘港专业上门按摩服务，到酒店或住所为您服务。传统按摩、理疗按摩、拔罐、刮痧。24小时营业。预约热线 0935-922-854。",
+    "ogTitle": "Home Massage Da Nang - 岘港专业上门按摩服务",
+    "ogDescription": "岘港专业上门按摩服务，到酒店或住所为您服务。传统按摩、理疗按摩、拔罐、刮痧。24小时营业。预约热线 0935-922-854。",
+    "twitterTitle": "Home Massage Da Nang - 岘港专业上门按摩服务",
+    "twitterDescription": "岘港专业上门按摩服务。24小时营业。热线 0935-922-854。",
+    "ogImage": "https://homemassagedanang.com/og-image-en.jpg",
+    "ogUrl": "https://homemassagedanang.com/zh/"
+  },
+  "nav": {
+    "about": "关于我们",
+    "services": "服务项目",
+    "benefits": "按摩功效",
+    "pricing": "价格",
+    "faq": "常见问题",
+    "contact": "联系我们",
+    "callNow": "致电 0935-922-854",
+    "menuLabel": "菜单"
+  },
+  "hero": {
+    "badge": "上门按摩 · 岘港",
+    "titlePart1": "专业",
+    "titlePart2": "上门",
+    "titleHighlight": "按摩服务",
+    "desc": "在酒店或家中即可享受水疗级的放松体验。训练有素、细心周到的按摩师帮您恢复活力、缓解压力。",
+    "ctaBook": "立即预约",
+    "trustText": "已有 2,000+ 位岘港客户信赖"
+  },
+  "about": {
+    "kicker": "关于我们",
+    "titlePart1": "健康与放松",
+    "titlePart2": "就在您身边",
+    "desc": "Home Massage Da Nang 的使命是让客户无需出门，就能享受最好的健康与放松体验。我们致力于在岘港提供品质最高、最安全、最便捷的上门按摩服务。",
+    "features": [
+      { "title": "方便快捷", "desc": "在家中或酒店即可按摩" },
+      { "title": "专业可靠", "desc": "按摩师均经过系统培训" },
+      { "title": "价格合理", "desc": "价格透明，无隐藏费用" },
+      { "title": "24小时服务", "desc": "随时为您服务" }
+    ],
+    "cardTrustPrefix": "已有",
+    "cardTrustCount": "2,000+",
+    "cardTrustSuffix": "位岘港客户信赖"
+  },
+  "services": {
+    "kicker": "服务套餐",
+    "title": "服务项目",
+    "subtitle": "选择最适合您身体需求的套餐",
+    "minutes": "分钟",
+    "price": "价格",
+    "bookNow": "立即预约",
+    "popular": "热门",
+    "items": [
+      {
+        "duration": "60",
+        "title": "基础套餐",
+        "desc": "轻柔的放松按摩，重点舒缓肩、颈、背等常见紧张部位。",
+        "features": ["快速缓解压力", "放松肌肉", "适合初次体验"],
+        "price": "400,000₫",
+        "priceOld": "450,000₫"
+      },
+      {
+        "duration": "90",
+        "title": "标准套餐",
+        "desc": "全身按摩结合穴位指压，促进血液循环，帮助恢复精力。",
+        "features": ["促进血液循环", "缓解全身酸痛", "改善睡眠质量"],
+        "price": "500,000₫",
+        "priceOld": "550,000₫"
+      },
+      {
+        "duration": "90",
+        "title": "高级套餐",
+        "desc": "深层组织按摩，作用于深层肌肉，针对慢性疼痛部位。",
+        "features": ["慢性疼痛调理", "释放肌肉紧张", "运动后恢复"],
+        "price": "600,000₫",
+        "priceOld": "650,000₫",
+        "featured": true
+      },
+      {
+        "duration": "120",
+        "title": "VIP 套餐",
+        "desc": "全面的 VIP 护理，结合全身按摩、热石疗法和基础面部护理。",
+        "features": ["极致放松", "排毒养生", "全身综合护理"],
+        "price": "750,000₫",
+        "priceOld": "800,000₫"
+      }
+    ]
+  },
+  "benefits": {
+    "kicker": "按摩功效",
+    "title": "按摩的神奇功效",
+    "subtitle": "按摩不只是放松，更是全面的健康护理",
+    "items": [
+      { "icon": "moon", "title": "缓解压力", "desc": "消除长时间紧张工作带来的疲劳与焦虑。" },
+      { "icon": "activity", "title": "改善睡眠", "desc": "帮助您每晚更轻松地进入深度睡眠。" },
+      { "icon": "heart", "title": "缓解疼痛", "desc": "舒缓肌肉酸痛、关节僵硬和慢性腰背痛。" },
+      { "icon": "heart", "title": "促进循环", "desc": "促进血液流动，为全身细胞输送氧气和营养。" },
+      { "icon": "zap", "title": "恢复精力", "desc": "找回体力，让您焕然一新、神清气爽。" },
+      { "icon": "shield", "title": "增强免疫", "desc": "激活淋巴系统，让身体更强健。" }
+    ]
+  },
+  "process": {
+    "kicker": "服务流程",
+    "title": "简单流程",
+    "subtitle": "只需 4 步，开启您的放松之旅",
+    "steps": [
+      { "title": "1. 预约", "desc": "拨打热线或填写预约表单" },
+      { "title": "2. 确认", "desc": "我们会回电确认您的预约" },
+      { "title": "3. 按摩师上门", "desc": "按摩师准时到达您的地址" },
+      { "title": "4. 放松", "desc": "在您自己的空间享受专业按摩" }
+    ]
+  },
+  "pricing": {
+    "kicker": "价格",
+    "title": "服务价格",
+    "subtitle": "价格透明，品质卓越",
+    "headerPackage": "套餐",
+    "headerDuration": "时长",
+    "headerPrice": "价格",
+    "footnote": "价格以越南盾（₫）计算。400,000₫ 约合 16 美元。"
+  },
+  "testimonials": {
+    "kicker": "客户评价",
+    "title": "客户怎么说",
+    "subtitle": "您的满意就是我们的成功",
+    "verifiedLabel": "已验证客户",
+    "items": [
+      {
+        "initial": "S",
+        "name": "Sarah Jenkins",
+        "quote": "服务非常棒！按摩师准时到达，带齐了所有用品，按摩手法非常专业。那天晚上我睡得特别好。"
+      },
+      {
+        "initial": "M",
+        "name": "Minh Tuan",
+        "quote": "价格合理透明。在岘港旅行时不用到处找水疗店，太方便了。我一定会再预约。"
+      },
+      {
+        "initial": "E",
+        "name": "Elena R.",
+        "quote": "指压手法很好，我的肩颈疼痛几乎消失了。小建议：按摩师因为堵车晚到了 5 分钟，但服务态度很好。"
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "常见问题",
+    "title": "常见问题",
+    "items": [
+      { "q": "需要提前多久预约？", "a": "建议至少提前 1–2 小时预约，以便我们为您安排最合适的按摩师。如有急需，我们也会根据按摩师的时间尽量安排。" },
+      { "q": "按摩师会自带用品吗？", "a": "会的。按摩师会带上干净的毛巾、按摩油以及所需的全部用品。" },
+      { "q": "服务费包含小费吗？", "a": "不包含，公布的价格不含小费。小费可根据您对按摩师的满意程度自愿支付。" },
+      { "q": "服务覆盖岘港哪些区域？", "a": "我们服务岘港所有市中心区域及全部沿海地区。" }
+    ]
+  },
+  "contact": {
+    "kicker": "联系我们",
+    "title": "立即预约",
+    "subtitle": "今天就让我们来照顾您的健康",
+    "hotline": "热线",
+    "address": "地址",
+    "addressValue": "越南岘港",
+    "hours": "营业时间",
+    "hoursValue": "24小时营业",
+    "form": {
+      "name": "姓名",
+      "namePlaceholder": "张三",
+      "phone": "电话",
+      "phonePlaceholder": "+86 1xx xxxx xxxx",
+      "email": "邮箱",
+      "emailPlaceholder": "email{'@'}example.com",
+      "service": "服务项目",
+      "servicePlaceholder": "请选择服务",
+      "datetime": "预约日期和时间",
+      "message": "留言",
+      "messagePlaceholder": "酒店名称、房间号或其他需求...",
+      "submit": "发送预约",
+      "thanks": "预约信息已复制。即将打开 Zalo，请粘贴到聊天框并发送给我们！"
+    }
+  },
+  "footer": {
+    "tagline": "岘港专业上门按摩，在您的私人空间带来放松与优质的健康护理。",
+    "quickLinks": "快速链接",
+    "linkHome": "首页",
+    "linkServices": "服务项目",
+    "linkAbout": "关于我们",
+    "linkContact": "联系我们",
+    "contact": "联系方式",
+    "addressValue": "越南岘港",
+    "hours": "营业时间",
+    "hoursValue": "24小时营业",
+    "copyright": "© 2026 Home Massage Da Nang. 版权所有。"
+  },
+  "floatingCta": "立即致电"
+}

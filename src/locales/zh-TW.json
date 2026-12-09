@@ -1,0 +1,271 @@
+{
+  "meta": {
+    "title": "Home Massage Da Nang - 峴港專業到府按摩服務",
+    "description": "峴港專業到府按摩服務，到飯店或住所為您服務。傳統按摩、理療按摩、拔罐、刮痧。24小時營業。預約熱線 0935-922-854。",
+    "ogTitle": "Home Massage Da Nang - 峴港專業到府按摩服務",
+    "ogDescription": "峴港專業到府按摩服務，到飯店或住所為您服務。傳統按摩、理療按摩、拔罐、刮痧。24小時營業。預約熱線 0935-922-854。",
+    "twitterTitle": "Home Massage Da Nang - 峴港專業到府按摩服務",
+    "twitterDescription": "峴港專業到府按摩服務。24小時營業。熱線 0935-922-854。",
+    "ogImage": "https://homemassagedanang.com/og-image-en.jpg",
+    "ogUrl": "https://homemassagedanang.com/zh-tw/"
+  },
+  "nav": {
+    "about": "關於我們",
+    "services": "服務項目",
+    "benefits": "按摩功效",
+    "pricing": "價格",
+    "faq": "常見問題",
+    "contact": "聯絡我們",
+    "callNow": "致電 0935-922-854",
+    "menuLabel": "選單"
+  },
+  "hero": {
+    "badge": "到府按摩 · 峴港",
+    "titlePart1": "專業",
+    "titlePart2": "到府",
+    "titleHighlight": "按摩服務",
+    "desc": "在飯店或家中即可享受SPA級的放鬆體驗。訓練有素、細心周到的按摩師幫您恢復活力、緩解壓力。",
+    "ctaBook": "立即預約",
+    "trustText": "已有 2,000+ 位峴港客戶信賴"
+  },
+  "about": {
+    "kicker": "關於我們",
+    "titlePart1": "健康與放鬆",
+    "titlePart2": "就在您身邊",
+    "desc": "Home Massage Da Nang 的使命是讓客戶無需出門，就能享受最好的健康與放鬆體驗。我們致力於在峴港提供品質最高、最安全、最便利的到府按摩服務。",
+    "features": [
+      {
+        "title": "方便快捷",
+        "desc": "在家中或飯店即可按摩"
+      },
+      {
+        "title": "專業可靠",
+        "desc": "按摩師均經過系統培訓"
+      },
+      {
+        "title": "價格合理",
+        "desc": "價格透明，無隱藏費用"
+      },
+      {
+        "title": "24小時服務",
+        "desc": "隨時為您服務"
+      }
+    ],
+    "cardTrustPrefix": "已有",
+    "cardTrustCount": "2,000+",
+    "cardTrustSuffix": "位峴港客戶信賴"
+  },
+  "services": {
+    "kicker": "服務套餐",
+    "title": "服務項目",
+    "subtitle": "選擇最適合您身體需求的套餐",
+    "minutes": "分鐘",
+    "price": "價格",
+    "bookNow": "立即預約",
+    "popular": "熱門",
+    "items": [
+      {
+        "duration": "60",
+        "title": "基礎套餐",
+        "desc": "輕柔的放鬆按摩，重點舒緩肩、頸、背等常見緊張部位。",
+        "features": [
+          "快速緩解壓力",
+          "放鬆肌肉",
+          "適合初次體驗"
+        ],
+        "price": "400,000₫",
+        "priceOld": "450,000₫"
+      },
+      {
+        "duration": "90",
+        "title": "標準套餐",
+        "desc": "全身按摩結合穴位指壓，促進血液迴圈，幫助恢復精力。",
+        "features": [
+          "促進血液迴圈",
+          "緩解全身痠痛",
+          "改善睡眠質量"
+        ],
+        "price": "500,000₫",
+        "priceOld": "550,000₫"
+      },
+      {
+        "duration": "90",
+        "title": "高階套餐",
+        "desc": "深層組織按摩，作用於深層肌肉，針對慢性疼痛部位。",
+        "features": [
+          "慢性疼痛調理",
+          "釋放肌肉緊張",
+          "運動後恢復"
+        ],
+        "price": "600,000₫",
+        "priceOld": "650,000₫",
+        "featured": true
+      },
+      {
+        "duration": "120",
+        "title": "VIP 套餐",
+        "desc": "全面的 VIP 護理，結合全身按摩、熱石療法和基礎面部護理。",
+        "features": [
+          "極致放鬆",
+          "排毒養生",
+          "全身綜合護理"
+        ],
+        "price": "750,000₫",
+        "priceOld": "800,000₫"
+      }
+    ]
+  },
+  "benefits": {
+    "kicker": "按摩功效",
+    "title": "按摩的神奇功效",
+    "subtitle": "按摩不只是放鬆，更是全面的健康護理",
+    "items": [
+      {
+        "icon": "moon",
+        "title": "緩解壓力",
+        "desc": "消除長時間緊張工作帶來的疲勞與焦慮。"
+      },
+      {
+        "icon": "activity",
+        "title": "改善睡眠",
+        "desc": "幫助您每晚更輕鬆地進入深度睡眠。"
+      },
+      {
+        "icon": "heart",
+        "title": "緩解疼痛",
+        "desc": "舒緩肌肉痠痛、關節僵硬和慢性腰背痛。"
+      },
+      {
+        "icon": "heart",
+        "title": "促進迴圈",
+        "desc": "促進血液流動，為全身細胞輸送氧氣和營養。"
+      },
+      {
+        "icon": "zap",
+        "title": "恢復精力",
+        "desc": "找回體力，讓您煥然一新、神清氣爽。"
+      },
+      {
+        "icon": "shield",
+        "title": "增強免疫",
+        "desc": "啟用淋巴系統，讓身體更強健。"
+      }
+    ]
+  },
+  "process": {
+    "kicker": "服務流程",
+    "title": "簡單流程",
+    "subtitle": "只需 4 步，開啟您的放鬆之旅",
+    "steps": [
+      {
+        "title": "1. 預約",
+        "desc": "撥打熱線或填寫預約表單"
+      },
+      {
+        "title": "2. 確認",
+        "desc": "我們會回電確認您的預約"
+      },
+      {
+        "title": "3. 按摩師到府",
+        "desc": "按摩師準時到達您的地址"
+      },
+      {
+        "title": "4. 放鬆",
+        "desc": "在您自己的空間享受專業按摩"
+      }
+    ]
+  },
+  "pricing": {
+    "kicker": "價格",
+    "title": "服務價格",
+    "subtitle": "價格透明，品質卓越",
+    "headerPackage": "套餐",
+    "headerDuration": "時長",
+    "headerPrice": "價格",
+    "footnote": "價格以越南盾（₫）計算。400,000₫ 約合 16 美元。"
+  },
+  "testimonials": {
+    "kicker": "客戶評價",
+    "title": "客戶怎麼說",
+    "subtitle": "您的滿意就是我們的成功",
+    "verifiedLabel": "已驗證客戶",
+    "items": [
+      {
+        "initial": "S",
+        "name": "Sarah Jenkins",
+        "quote": "服務非常棒！按摩師準時到達，帶齊了所有用品，按摩手法非常專業。那天晚上我睡得特別好。"
+      },
+      {
+        "initial": "M",
+        "name": "Minh Tuan",
+        "quote": "價格合理透明。在峴港旅行時不用到處找SPA店，太方便了。我一定會再預約。"
+      },
+      {
+        "initial": "E",
+        "name": "Elena R.",
+        "quote": "指壓手法很好，我的肩頸疼痛幾乎消失了。小建議：按摩師因為堵車晚到了 5 分鐘，但服務態度很好。"
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "常見問題",
+    "title": "常見問題",
+    "items": [
+      {
+        "q": "需要提前多久預約？",
+        "a": "建議至少提前 1–2 小時預約，以便我們為您安排最合適的按摩師。如有急需，我們也會根據按摩師的時間儘量安排。"
+      },
+      {
+        "q": "按摩師會自帶用品嗎？",
+        "a": "會的。按摩師會帶上乾淨的毛巾、按摩油以及所需的全部用品。"
+      },
+      {
+        "q": "服務費包含小費嗎？",
+        "a": "不包含，公佈的價格不含小費。小費可根據您對按摩師的滿意程度自願支付。"
+      },
+      {
+        "q": "服務覆蓋峴港哪些區域？",
+        "a": "我們服務峴港所有市中心區域及全部沿海地區。"
+      }
+    ]
+  },
+  "contact": {
+    "kicker": "聯絡我們",
+    "title": "立即預約",
+    "subtitle": "今天就讓我們來照顧您的健康",
+    "hotline": "熱線",
+    "address": "地址",
+    "addressValue": "越南峴港",
+    "hours": "營業時間",
+    "hoursValue": "24小時營業",
+    "form": {
+      "name": "姓名",
+      "namePlaceholder": "王小明",
+      "phone": "電話",
+      "phonePlaceholder": "+886 9xx xxx xxx",
+      "email": "電子郵件",
+      "emailPlaceholder": "email{'@'}example.com",
+      "service": "服務項目",
+      "servicePlaceholder": "請選擇服務",
+      "datetime": "預約日期和時間",
+      "message": "留言",
+      "messagePlaceholder": "飯店名稱、房間號或其他需求...",
+      "submit": "傳送預約",
+      "thanks": "預約資訊已複製。即將開啟 Zalo，請貼上到聊天視窗並傳送給我們！"
+    }
+  },
+  "footer": {
+    "tagline": "峴港專業到府按摩，在您的私人空間帶來放鬆與優質的健康護理。",
+    "quickLinks": "快速連結",
+    "linkHome": "首頁",
+    "linkServices": "服務項目",
+    "linkAbout": "關於我們",
+    "linkContact": "聯絡我們",
+    "contact": "聯絡方式",
+    "addressValue": "越南峴港",
+    "hours": "營業時間",
+    "hoursValue": "24小時營業",
+    "copyright": "© 2026 Home Massage Da Nang. 版權所有。"
+  },
+  "floatingCta": "立即致電"
+}
